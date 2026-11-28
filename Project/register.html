@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    
+    <div class="container">
+        <!-- image -->
+         <div class="left-side">
+            <img src="image/sing-up.jpg" alt="">
+         </div>
+         <div class="right-side">
+            <h2 class="form-title">Register</h2>
+            <form action="" id="registerForm">
+                <div class="form-group">
+                    <label for="">Name</label>
+                    <div class="name-row">
+                        <input type="text" id="firstname" placeholder="First Name" required>
+                        <input type="text" id="lastName" placeholder="Last Name" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Password" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="rePasword">Re-enter Password</label>
+                    <input type="password" id="rePassword" placeholder="Re-enter Password" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" placeholder="Phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="">Gender</label>
+                    <div class="gender-group">
+                        <input type="radio" id="male" name="gender" value="Male">
+                        <label for="male" class="inline-label">Male</label>
+
+                        <input type="radio" id="female" name="gender" value="Female">
+                        <label for="female" class="inline-label">Female</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <textarea name="" id="address" rows="4"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <input type="checkbox" id="remember">
+                    <label for="remember" id="inline-label">Remember</label>
+                </div>
+
+                <button type="submit" id="btnSingUp">Sign Up</button>
+            </form>
+         </div>
+    </div>
+
+    <!-- <script src="script.js"></script> -->
+</body>
+</html>
