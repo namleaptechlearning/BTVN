@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebCraft Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Bricolage+Grotesque:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <a href="#" class="logo">
+                <span class="logo-badge">&lt;/&lt;</span>
+                <span>WebCraft</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#noidung">Nội dung</a></li>
+                    <li><a href="#lo-trinh">Lộ trình</a></li>
+                    <li><a href="#dang-ky">Đăng ký</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Form đăng ký -->
+         <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-left">
+                    <span class="hero-tag">Lớp học thực hành HTML/CSS cơ bản</span>
+                    <h1>Tự tay dựng <span>Landing Page</span> chuẩn đẹp chỉ sau 4 buổi</h1>
+                    <p class="hero-desc">
+                        Nắm vững tư duy bố cụng Flexbox, CSS Grid, Biến CSS và thiết kế Responsive, đi đôi với thực hành sản phẩm thực tế ngay tại lớp
+                    </p>
+
+                    <div class="code-window">
+                        <div class="code-dots">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                        </div>
+                        <pre><code><span class="code-comment">/* Bố cục chuẩn chỉnh với CSS Grid</span>
+                        <span class="code-keyword">.hero-grid</span>{
+                            <span class="code-prop">display</span>: <span class="code-val">grid</span>;
+                            <span class="code-prop">grid-template-columns</span>: <span class="code-val">1.15fr 0.85fr</span>;
+                            <span class="code-prop">gap</span>: <span class="code-val">40px</span>;
+                        }</code></pre>
+                    </div>
+                </div>
+                <div class="form-card" id="dang-ky">
+                    <h2>Đăng ký học thử miễn phí</h2>
+                    <p class="form-subtutle">Điền thông tin để nhận tư vấn và giữ suất học thử tuần này</p>
+
+                    <form action="#" method="post">
+                        <div class="form-group">
+                            <laber for="fullname">Họ và tên *</laber>
+                            <input type="text" id="fullname" name="fullname" class="form-control" placeholder="Nguyễn Văn A" required>
+                        </div>
+
+                        <div class="form-group">
+                            <laber for="fullname">Email *</laber>
+                            <input type="text" id="email" name="email" class="form-control" placeholder="ban@example.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <laber for="fullname">Số điện thoại *</laber>
+                            <input type="text" id="phone" name="phone" class="form-control" placeholder="0912 345 678" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="schedule">Ca học mong muốn</label>
+                            <select name="schedule" id="schedule" class="form-control">
+                                <option value="toi-2-4-6">Tối thứ 2 - 4 - 6 (19:30 - 21:30)</option>
+                                <option value="toi-3-5-7">Tối thứ 3 - 5 - 7 (19:30 - 21:30)</option>
+                            </select>
+                        </div>
+
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="consent" name="consent" required>
+                            <label for="consent">Tôi đồng ý để trung tâm liên hệ lịch tư vấn lịch học và gửi tài liệu khóa học qua thông tin trên</label>
+                        </div>
+
+                        <button type="submit" class="btn-submit">Giữ chỗ học thử</button>
+                    </form>
+                </div>
+            </div>
+</section>
+
+        <!-- Phần 3: Bạn sẽ làm được gì -->
+        <section id="noi-dung">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Bạn sẽ làm được gì?</h2>
+                    <p>Những kỹ năng cốt lõi giúp bạn tự tin cắt giao diện từ bản thiết kế sang trang web hoàn chỉnh.</p>
+                </div>
+
+                <div class="outcomes-grid">
+                    <div class="outcome-card featured">
+                        <div>
+                            <div class="outcome-icon">01</div>
+                            <h3>Xây dựng Landing Page hoàn chỉnh từ con số 0</h3>
+                            <p>Biết cách phân tích bố cục trang web, tổ chức mã HTML ngữ nghĩa sạch sẽ, dễ bảo trì và triển khai trực tiếp lên Internet để làm portfolio cá nhân.</p>
+                        </div>
+                    </div>
+
+                    <div class="outcome-card">
+                        <div>
+                            <div class="outcome-icon">02</div>
+                            <h3>Làm chủ Flexbox &amp; Grid</h3>
+                            <p>Chia cột, căn chỉnh nội dung linh hoạt mà không cần phụ thuộc vào các thư viện CSS nặng nề.</p>
+                        </div>
+                    </div>
+
+                    <div class="outcome-card">
+                        <div>
+                            <div class="outcome-icon">03</div>
+                            <h3>Tương thích mọi thiết bị</h3>
+                            <p>Sử dụng Media Query và biến CSS giúp giao diện hiển thị sắc nét trên cả máy tính lẫn điện thoại.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lộ trình 4 buổi -->
+         <section id="lo-trinh">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Lộ trình 4 buổi thực chiến</h2>
+                    <p>Học gọn trọng tâm, thực hành ngay trên bài tập dự án từng buổi.</p>
+                </div>
+
+                <ol class="roadmap-list">
+                    <li class="roadmap-item">
+                        <span class="sesion-label">Buổi 01</span>
+                        <h3>HTML Ngữ nghĩa &amp; Form</h3>
+                        <p>Cấu trúc trang chuẩn semantic, xây dựng biểu mẫu đăng ký đầy đủ nhãn, kiểm tra dữ liệu đầu vào</p>
+                    </li>
+
+                    <li class="roadmap-item">
+                        <span class="sesion-label">Buổi 02</span>
+                        <h3>Biến CSS &amp; Flexbox</h3>
+                        <p>Quản lý bảng màu, font chữ bằng biến <code>:root</code> và dàn trang thanh điều hướng với Flexbox.</p>
+                    </li>
+
+                    <li class="roadmap-item">
+                        <span class="session-label">Buổi 03</span>
+                        <h3>Bố cục đa cột với Grid</h3>
+                        <p>Thiết kế khu vực Hero 2 cột bất đối xứng, lưới thẻ tính năng nổi bật và danh sách lộ trình</p>
+                    </li>
+
+                    <li class="roadmap-item">
+                        <span class="sesion-label">Buổi 04</span>
+                        <h3>Respinsive &amp; Hoàn thiện</h3>
+                        <p>Tối ưu hiển thị dưới 820px, tinh chỉnh hiệu ứng <code>:hover</code>, <code>:focus</code> và xuất bản web. </p>
+                    </li>
+                </ol>
+            </div>
+         </section>
+    </main>
+
+    <!-- footer -->
+     <footer>
+        <div class="container">
+            <p>&copy; 2026 WebCraft Studio. Bài thực hành Landing Page HTML/CSS cơ bản.</p>
+        </div>
+     </footer>
+
+     <section id="faq">
+    <div class="container">
+        <div class="section-header">
+            <h2>Câu hỏi thường gặp</h2>
+            <p>Giải đáp nhanh những thắc mắc phổ biến trước khi bạn đăng ký buổi học thử.</p>
+        </div>
+
+        <div class="faq-list">
+            <details class="faq-item" open>
+                <summary>Chưa biết gì về lập trình có theo học được không?</summary>
+                <div class="faq-answer">
+                    Hoàn toàn được. Khóa học thiết kế dành riêng cho người mới bắt đầu từ con số 0, hướng dẫn từng bước từ cách cài đặt VS Code, viết thẻ HTML đầu tiên đến khi hoàn thiện trang web.
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>Buổi học thử có hoàn toàn miễn phí không?</summary>
+                <div class="faq-answer">
+                    Có. Bạn được tham gia học thử miễn phí buổi đầu tiên cùng giảng viên và nhận bộ tài liệu thực hành mẫu mà không phát sinh bất kỳ chi phí nào.
+                </div>
+            </details>
+            <!-- ... các câu hỏi tiếp theo ... -->
+        </div>
+    </div>
+</section>
+     <script src="script.js"></script>
+</body>
+</html>
